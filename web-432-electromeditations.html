@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>432 ElectroMeditations — Donde el Sonido se Convierte en Sanación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg-deep: #07050F;
+      --bg-dark: #0D0A1C;
+      --bg-mid: #130F24;
+      --purple: #7B6CF6;
+      --purple-light: #A89CF7;
+      --purple-glow: #5C4EE0;
+      --lavender: #C4BAF5;
+      --blush: #F0EBF8;
+      --gold: #C4A96F;
+      --white: #FFFFFF;
+      --muted: rgba(255,255,255,0.55);
+      --light: rgba(255,255,255,0.82);
+      --border: rgba(255,255,255,0.07);
+      --border-purple: rgba(123,108,246,0.25);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg-deep);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-track { background: var(--bg-deep); }
+    ::-webkit-scrollbar-thumb { background: var(--purple); border-radius: 2px; }
+
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      line-height: 1.05;
+    }
+
+    .eyebrow {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--purple-light);
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 1.6rem 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: padding .4s, background .4s, border-color .4s;
+      border-bottom: 1px solid transparent;
+    }
+    nav.scrolled {
+      background: rgba(7,5,15,0.93);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      padding: 1rem 3rem;
+      border-color: var(--border);
+    }
+    .nav-logo {
+      display: flex; align-items: center; gap: .7rem;
+      text-decoration: none;
+    }
+    .nav-logo-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: .82rem; font-weight: 600;
+      letter-spacing: .14em; color: var(--white); line-height: 1.25;
+    }
+    .nav-logo-text span {
+      display: block; font-size: .6rem;
+      color: var(--purple-light); letter-spacing: .28em; font-weight: 400;
+    }
+    .nav-links { display: flex; gap: 2.4rem; list-style: none; align-items: center; }
+    .nav-links a {
+      color: var(--light); text-decoration: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: .78rem; font-weight: 400; letter-spacing: .08em;
+      transition: color .25s;
+    }
+    .nav-links a:hover { color: var(--lavender); }
+    .nav-cta {
+      border: 1px solid var(--purple) !important;
+      padding: .55rem 1.4rem !important;
+      border-radius: 100px !important;
+      transition: background .3s, color .3s !important;
+    }
+    .nav-cta:hover { background: var(--purple) !important; color: #fff !important; }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; padding: 4px;
+    }
+    .hamburger span { display: block; width: 22px; height: 1.5px; background: white; transition: .3s; }
+
+    /* ── MOBILE MENU ── */
+    #mobileMenu {
+      position: fixed; inset: 0; z-index: 999;
+      background: rgba(7,5,15,.97);
+      backdrop-filter: blur(24px);
+      display: none; flex-direction: column;
+      align-items: center; justify-content: center; gap: 2.2rem;
+    }
+    #mobileMenu a {
+      color: white; text-decoration: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.4rem; font-weight: 300;
+    }
+    .mob-close {
+      background: none; border: none; color: rgba(255,255,255,.35);
+      font-size: 2rem; cursor: pointer; margin-top: 1rem;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      height: 100vh;
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 90% 70% at 50% 45%, rgba(92,78,224,.22) 0%, transparent 60%),
+        radial-gradient(ellipse 45% 45% at 80% 20%, rgba(180,120,220,.15) 0%, transparent 55%),
+        radial-gradient(ellipse 55% 55% at 15% 80%, rgba(60,45,160,.18) 0%, transparent 55%),
+        var(--bg-deep);
+    }
+    .hero-orb {
+      position: absolute; border-radius: 50%;
+      filter: blur(90px); pointer-events: none;
+      animation: orbFloat 10s ease-in-out infinite;
+    }
+    .orb1 { width: 650px; height: 650px; top: -180px; left: -220px; background: radial-gradient(circle, rgba(92,78,224,.14) 0%, transparent 70%); animation-delay: 0s; }
+    .orb2 { width: 420px; height: 420px; bottom: -80px; right: -120px; background: radial-gradient(circle, rgba(180,110,220,.11) 0%, transparent 70%); animation-delay: -4s; }
+    .orb3 { width: 320px; height: 320px; top: 38%; left: 58%; background: radial-gradient(circle, rgba(100,180,240,.09) 0%, transparent 70%); animation-delay: -7s; }
+    @keyframes orbFloat {
+      0%,100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-28px) scale(1.04); }
+    }
+    .hero-wave-svg {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      height: 180px; opacity: .12; pointer-events: none;
+    }
+    .hero-content {
+      position: relative; z-index: 10;
+      text-align: center; max-width: 920px; padding: 0 2rem;
+    }
+    .hero-mark { margin-bottom: 1.8rem; opacity: 0; animation: fadeUp 1s ease .1s forwards; }
+    .hero-mark svg { width: 76px; height: 76px; }
+    .hero-eyebrow { margin-bottom: 1.4rem; opacity: 0; animation: fadeUp 1s ease .3s forwards; }
+    .hero-title {
+      font-size: clamp(3.6rem, 8.5vw, 7.2rem);
+      font-weight: 300; margin-bottom: 1.6rem;
+      opacity: 0; animation: fadeUp 1s ease .5s forwards;
+    }
+    .hero-title em { font-style: italic; color: var(--lavender); }
+    .hero-sub {
+      font-size: clamp(.92rem,1.4vw,1.1rem);
+      color: var(--muted); max-width: 580px;
+      margin: 0 auto 2.6rem; line-height: 1.9; font-weight: 300;
+      opacity: 0; animation: fadeUp 1s ease .7s forwards;
+    }
+    .hero-ctas {
+      display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+      opacity: 0; animation: fadeUp 1s ease .9s forwards;
+    }
+    .scroll-hint {
+      position: absolute; bottom: 2rem; left: 50%;
+      transform: translateX(-50%); z-index: 10;
+      opacity: 0; animation: fadeUp 1s ease 1.2s forwards;
+      display: flex; flex-direction: column; align-items: center; gap: .4rem;
+    }
+    .scroll-hint span {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: .62rem; letter-spacing: .3em;
+      text-transform: uppercase; color: var(--muted);
+    }
+    .scroll-line {
+      width: 1px; height: 48px;
+      background: linear-gradient(to bottom, transparent, var(--purple-light));
+      animation: scrollPulse 2.2s ease-in-out infinite;
+    }
+    @keyframes scrollPulse {
+      0% { transform: scaleY(0); transform-origin: top; opacity: 0; }
+      50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+      100% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+    }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(32px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes fadeDown { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:translateY(0); } }
+
+    /* ── BUTTONS ── */
+    .btn-primary {
+      background: linear-gradient(135deg, var(--purple), var(--purple-glow));
+      color: white; border: none;
+      padding: 1rem 2.6rem; border-radius: 100px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: .84rem; font-weight: 500; letter-spacing: .1em;
+      cursor: pointer; text-decoration: none; display: inline-block;
+      transition: transform .3s, box-shadow .3s;
+      box-shadow: 0 8px 32px rgba(92,78,224,.38);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 44px rgba(92,78,224,.58); }
+    .btn-secondary {
+      background: transparent; color: white;
+      border: 1px solid rgba(255,255,255,.28);
+      padding: 1rem 2.6rem; border-radius: 100px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: .84rem; font-weight: 400; letter-spacing: .1em;
+      cursor: pointer; text-decoration: none; display: inline-block;
+      transition: border-color .3s, background .3s;
+    }
+    .btn-secondary:hover { border-color: var(--purple-light); background: rgba(255,255,255,.04); }
+
+    /* ── MARQUEE ── */
+    .marquee-band {
+      padding: 1.4rem 0; overflow: hidden;
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      background: rgba(92,78,224,.04);
+    }
+    .marquee-track {
+      display: flex; gap: 2.8rem;
+      animation: marquee 28s linear infinite; white-space: nowrap;
+    }
+    .marquee-item {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem; font-style: italic;
+      color: var(--muted); letter-spacing: .05em; flex-shrink: 0;
+    }
+    .m-sep { color: var(--purple); }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ── SECTIONS BASE ── */
+    section { padding: 8rem 0; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 3rem; }
+    .sec-header { text-align: center; margin-bottom: 5rem; }
+    .sec-title {
+      font-size: clamp(2.6rem,5.5vw,4.6rem);
+      font-weight: 300; margin-top: .7rem; margin-bottom: 1.4rem;
+    }
+    .sec-title em { font-style: italic; color: var(--lavender); }
+    .sec-sub {
+      font-size: .97rem; color: var(--muted);
+      max-width: 520px; margin: 0 auto; line-height: 1.85; font-weight: 300;
+    }
+
+    /* ── WHAT WE ARE ── */
+    .what-bg { background: var(--bg-dark); }
+    .what-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+    .what-visual-wrap {
+      height: 520px;
+      background: linear-gradient(135deg, rgba(92,78,224,.14), rgba(180,100,220,.07));
+      border-radius: 50% 50% 50% 50% / 55% 55% 45% 45%;
+      border: 1px solid rgba(123,108,246,.18);
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    .what-visual-wrap::before {
+      content: '';
+      position: absolute; inset: -60%;
+      background: conic-gradient(from 0deg, transparent 0%, rgba(92,78,224,.08) 50%, transparent 100%);
+      animation: spin 14s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .what-visual-inner {
+      position: relative; z-index: 1;
+      text-align: center; padding: 2rem;
+    }
+    .what-visual-inner p { font-size: .78rem; color: rgba(255,255,255,.22); font-style: italic; }
+    .freq-badge {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: rgba(92,78,224,.13);
+      border: 1px solid rgba(123,108,246,.28);
+      border-radius: 100px; padding: .38rem 1rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: .72rem; font-weight: 600; letter-spacing: .1em;
+      color: var(--lavender); margin-bottom: 1.4rem;
+    }
+    .freq-dot {
+      width: 6px; height: 6px;
+      background: var(--purple); border-radius: 50%;
+      animation: dotPulse 2s ease-in-out infinite;
+    }
+    @keyframes dotPulse { 0%,100% { opacity:1;transform:scale(1); } 50% { opacity:.45;transform:scale(.65); } }
+    .what-content h2 { font-size: clamp(2.2rem,4vw,3.4rem); margin-bottom: 1.4rem; }
+    .what-content h2 em { font-style: italic; color: var(--lavender); }
+    .what-content p { color: var(--muted); margin-bottom: 1.4rem; line-height: 1.9; font-weight: 300; }
+    .stats-row {
+      display: grid; grid-template-columns: repeat(3,1fr);
+      gap: 1.8rem; margin-top: 2.8rem; padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+    .stat-n {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem; font-weight: 300; color: var(--lavender); line-height: 1;
+    }
+    .stat-l {
+      font-size: .72rem; color: var(--muted);
+      letter-spacing: .1em; text-transform: uppercase; margin-top: .2rem;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* ── HOW WE DO IT ── */
+    .how-section { background: var(--bg-deep); }
+    .how-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+    .how-visual {
+      height: 480px;
+      background: linear-gradient(160deg, rgba(92,78,224,.1), rgba(0,0,0,0));
+      border: 1px solid var(--border-purple);
+      border-radius: 24px;
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    .how-visual::after {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--purple), transparent);
+    }
+    .how-visual-text { font-size: .78rem; color: rgba(255,255,255,.2); font-style: italic; text-align: center; padding: 2rem; }
+    .how-content h2 { font-size: clamp(2.2rem,4vw,3.4rem); margin-bottom: 1.6rem; }
+    .how-content h2 em { font-style: italic; color: var(--lavender); }
+    .how-content p { color: var(--muted); line-height: 1.9; font-weight: 300; margin-bottom: 1.4rem; }
+    .how-highlights { display: flex; flex-direction: column; gap: .9rem; margin-top: 2rem; }
+    .how-item {
+      display: flex; align-items: flex-start; gap: 1rem;
+      padding: 1.2rem 1.4rem;
+      background: rgba(255,255,255,.02);
+      border: 1px solid var(--border);
+      border-radius: 12px; transition: all .3s;
+    }
+    .how-item:hover { border-color: var(--border-purple); background: rgba(92,78,224,.05); }
+    .how-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: .1rem; }
+    .how-item-text h4 { font-family: 'Space Grotesk', sans-serif; font-size: .88rem; font-weight: 500; margin-bottom: .25rem; }
+    .how-item-text p { font-size: .83rem; color: var(--muted); line-height: 1.6; }
+
+    /* ── SERVICES ── */
+    .services-bg { background: var(--bg-mid); }
+    .services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.4rem; }
+    .svc-card {
+      background: rgba(255,255,255,.025);
+      border: 1px solid var(--border);
+      border-radius: 20px; padding: 2.4rem 1.8rem;
+      transition: all .4s; position: relative; overflow: hidden;
+    }
+    .svc-card::after {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(to right, transparent, var(--purple), transparent);
+      opacity: 0; transition: opacity .4s;
+    }
+    .svc-card:hover { background: rgba(92,78,224,.07); border-color: var(--border-purple); transform: translateY(-4px); }
+    .svc-card:hover::after { opacity: 1; }
+    .svc-icon { margin-bottom: 1.4rem; }
+    .svc-card h3 { font-size: 1.45rem; font-weight: 400; margin-bottom: .65rem; }
+    .svc-card p { font-size: .86rem; color: var(--muted); line-height: 1.8; font-weight: 300; }
+
+    /* ── SCIENCE / WAVES ── */
+    .science-bg { background: var(--bg-dark); }
+    .waves-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.4rem; margin-top: 4rem; }
+    .wave-card {
+      background: rgba(255,255,255,.02);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 2rem 1.8rem;
+      display: flex; gap: 1.4rem;
+      transition: all .3s;
+    }
+    .wave-card:hover { border-color: var(--border-purple); background: rgba(92,78,224,.05); }
+    .wave-sym {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem; font-weight: 300;
+      color: var(--purple-light); line-height: 1; min-width: 50px;
+    }
+    .wave-info h4 { font-size: 1.15rem; font-weight: 400; margin-bottom: .4rem; }
+    .wave-hz { color: var(--purple-light); font-size: .78rem; margin-left: .5rem; font-family: 'Space Grotesk', sans-serif; }
+    .wave-info p { font-size: .84rem; color: var(--muted); line-height: 1.75; }
+
+    /* ── BENEFITS ── */
+    .benefits-bg { background: var(--bg-deep); }
+    .benefits-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; }
+    .ben-item {
+      text-align: center; padding: 1.8rem 1rem;
+      background: rgba(255,255,255,.02);
+      border: 1px solid var(--border);
+      border-radius: 16px; transition: all .3s;
+    }
+    .ben-item:hover { background: rgba(92,78,224,.07); border-color: var(--border-purple); transform: translateY(-3px); }
+    .ben-icon { font-size: 1.7rem; margin-bottom: .65rem; display: block; }
+    .ben-item p { font-size: .83rem; color: var(--muted); line-height: 1.5; }
+
+    /* ── GALLERY ── */
+    .gallery-bg { background: var(--bg-mid); overflow: hidden; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(12,1fr);
+      gap: 1rem;
+    }
+    .g-item {
+      background: rgba(92,78,224,.07);
+      border: 1px solid var(--border);
+      border-radius: 12px; overflow: hidden;
+      position: relative; transition: border-color .35s;
+    }
+    .g-item:hover { border-color: rgba(123,108,246,.4); }
+    .g-item:hover .g-overlay { opacity: 1; }
+    .g1 { grid-column: span 5; }
+    .g2 { grid-column: span 4; }
+    .g3 { grid-column: span 3; }
+    .g4 { grid-column: span 3; }
+    .g5 { grid-column: span 5; }
+    .g6 { grid-column: span 4; }
+    .g-ph {
+      height: 260px;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: .4rem;
+      background: linear-gradient(135deg, rgba(92,78,224,.09), rgba(180,100,220,.04));
+    }
+    .g-ph-icon { font-size: 1.6rem; opacity: .28; }
+    .g-ph p { font-size: .7rem; color: rgba(255,255,255,.18); text-align: center; padding: 0 1rem; }
+    .g-overlay {
+      position: absolute; inset: 0;
+      background: rgba(92,78,224,.28);
+      opacity: 0; transition: opacity .3s;
+    }
+    .gallery-note {
+      text-align: center; margin-top: 1.8rem;
+      font-size: .78rem; color: var(--muted); font-style: italic;
+    }
+    .gallery-note code { color: var(--purple-light); font-style: normal; }
+
+    /* ── CLIENTS ── */
+    .clients-bg { background: var(--bg-dark); padding: 5rem 0; }
+    .clients-label {
+      text-align: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: .68rem; letter-spacing: .32em;
+      text-transform: uppercase; color: var(--muted); margin-bottom: 2.6rem;
+    }
+    .clients-wrap {
+      display: flex; flex-wrap: wrap; gap: .8rem;
+      justify-content: center; align-items: center;
+    }
+    .client-tag {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: .76rem; font-weight: 500; color: rgba(255,255,255,.3);
+      letter-spacing: .1em; text-transform: uppercase;
+      padding: .55rem 1.4rem;
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: 100px; transition: all .3s;
+    }
+    .client-tag:hover { color: rgba(255,255,255,.65); border-color: var(--border-purple); }
+
+    /* ── EVENTS ── */
+    .events-bg { background: var(--bg-deep); }
+    .events-list { display: flex; flex-direction: column; gap: 1.4rem; margin-bottom: 5rem; }
+    .ev-card {
+      display: grid; grid-template-columns: 110px 1fr auto;
+      gap: 2.4rem; align-items: center;
+      background: rgba(255,255,255,.02);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 1.8rem 2.4rem;
+      transition: all .4s;
+    }
+    .ev-card:hover { background: rgba(92,78,224,.07); border-color: var(--border-purple); transform: translateX(5px); }
+    .ev-date { text-align: center; }
+    .ev-day { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; font-weight: 300; color: var(--lavender); line-height: 1; }
+    .ev-month { font-family: 'Space Grotesk', sans-serif; font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-top: .2rem; }
+    .ev-info h3 { font-size: 1.45rem; font-weight: 400; margin-bottom: .45rem; }
+    .ev-info p { font-size: .84rem; color: var(--muted); }
+    .ev-meta { display: flex; gap: 1.4rem; margin-top: .6rem; }
+    .ev-meta span { font-size: .72rem; color: var(--purple-light); font-family: 'Space Grotesk', sans-serif; }
+
+    /* ── FORM ── */
+    .form-box {
+      background: rgba(92,78,224,.06);
+      border: 1px solid var(--border-purple);
+      border-radius: 24px; padding: 4rem;
+    }
+    .form-box h3 { font-size: 2.4rem; font-weight: 300; margin-bottom: .4rem; }
+    .form-box > p { color: var(--muted); margin-bottom: 2.4rem; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .fg { display: flex; flex-direction: column; gap: .45rem; }
+    .fg.full { grid-column: span 2; }
+    .fg label {
+      font-size: .7rem; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--muted); font-family: 'Space Grotesk', sans-serif;
+    }
+    .fg input, .fg select, .fg textarea {
+      background: rgba(255,255,255,.05);
+      border: 1px solid var(--border);
+      border-radius: 10px; padding: .88rem 1.1rem;
+      color: white; font-family: 'Inter', sans-serif;
+      font-size: .88rem; outline: none; transition: border-color .3s;
+      -webkit-appearance: none;
+    }
+    .fg select { cursor: pointer; }
+    .fg select option { background: var(--bg-dark); color: white; }
+    .fg textarea { resize: vertical; min-height: 100px; }
+    .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--purple); }
+    .fg input::placeholder, .fg textarea::placeholder { color: rgba(255,255,255,.18); }
+    .form-sub { grid-column: span 2; text-align: center; margin-top: .8rem; }
+
+    /* ── MOVEMENT / ABOUT ── */
+    .movement-bg { background: var(--bg-mid); }
+    .movement-body { max-width: 760px; margin: 0 auto; text-align: center; }
+    .movement-body h2 { font-size: clamp(2.4rem,5vw,4rem); margin-bottom: 1.8rem; }
+    .movement-body h2 em { font-style: italic; color: var(--lavender); }
+    .movement-body p { color: var(--muted); line-height: 2; font-size: 1rem; margin-bottom: 1.4rem; font-weight: 300; }
+    .pillars { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.8rem; margin-top: 5rem; }
+    .pillar {
+      text-align: center; padding: 2.4rem 1.4rem;
+      background: rgba(255,255,255,.02);
+      border: 1px solid var(--border); border-radius: 20px;
+    }
+    .pillar-n { font-family: 'Cormorant Garamond', serif; font-size: 3.6rem; font-weight: 300; color: rgba(92,78,224,.28); line-height: 1; margin-bottom: .4rem; }
+    .pillar h4 { font-size: 1.25rem; font-weight: 400; margin-bottom: .65rem; }
+    .pillar p { font-size: .84rem; color: var(--muted); line-height: 1.75; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials-bg { background: var(--bg-dark); }
+    .testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.4rem; }
+    .testi-card {
+      background: rgba(255,255,255,.02);
+      border: 1px solid var(--border);
+      border-radius: 20px; padding: 2.4rem;
+      transition: all .4s;
+    }
+    .testi-card:hover { background: rgba(92,78,224,.05); border-color: var(--border-purple); }
+    .testi-q { font-family: 'Cormorant Garamond', serif; font-size: 3.8rem; color: var(--purple); opacity: .38; line-height: .4; margin-bottom: 1.4rem; }
+    .testi-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1rem; font-weight: 400; line-height: 1.85; color: var(--light); margin-bottom: 1.8rem; }
+    .testi-author { display: flex; align-items: center; gap: .9rem; }
+    .testi-av {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--purple), var(--purple-glow));
+      display: flex; align-items: center; justify-content: center;
+      font-size: .82rem; font-weight: 600; flex-shrink: 0;
+    }
+    .testi-name { font-size: .88rem; font-weight: 500; }
+    .testi-ev { font-size: .72rem; color: var(--muted); margin-top: .1rem; }
+
+    /* ── INSTAGRAM ── */
+    .ig-section { background: var(--bg-deep); text-align: center; }
+    .ig-handle-big { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; font-weight: 500; letter-spacing: .12em; color: var(--lavender); margin: .6rem 0 1.6rem; }
+    .ig-grid { display: grid; grid-template-columns: repeat(6,1fr); gap: .5rem; margin: 2.8rem 0; }
+    .ig-post {
+      aspect-ratio: 1;
+      background: rgba(92,78,224,.07);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden; cursor: pointer; transition: border-color .3s;
+    }
+    .ig-post:hover { border-color: rgba(123,108,246,.4); }
+    .ig-post:hover .ig-ov { opacity: 1; }
+    .ig-ph { font-size: .58rem; color: rgba(255,255,255,.14); text-align: center; padding: .4rem; }
+    .ig-ov { position: absolute; inset: 0; background: rgba(92,78,224,.38); opacity: 0; transition: opacity .3s; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+
+    /* ── CONTACT ── */
+    .contact-bg { background: var(--bg-mid); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 5rem; align-items: start; }
+    .contact-info h2 { font-size: clamp(2rem,4vw,3.4rem); margin-bottom: 1.4rem; }
+    .contact-info h2 em { font-style: italic; color: var(--lavender); }
+    .contact-info p { color: var(--muted); line-height: 1.85; margin-bottom: 2.4rem; font-weight: 300; }
+    .contact-details { display: flex; flex-direction: column; gap: 1.1rem; }
+    .c-detail { display: flex; align-items: center; gap: 1rem; }
+    .c-icon {
+      width: 38px; height: 38px;
+      background: rgba(92,78,224,.14);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: .95rem; flex-shrink: 0;
+    }
+    .c-text { font-size: .88rem; color: var(--muted); }
+    .c-text a { color: var(--lavender); text-decoration: none; transition: color .2s; }
+    .c-text a:hover { color: white; }
+    .contact-form-box {
+      background: rgba(255,255,255,.02);
+      border: 1px solid var(--border);
+      border-radius: 20px; padding: 2.8rem;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--bg-deep);
+      border-top: 1px solid var(--border);
+      padding: 4rem 0 2rem;
+    }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+    .f-brand p { font-size: .86rem; color: var(--muted); line-height: 1.8; margin-top: 1rem; max-width: 270px; }
+    .f-statement { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; font-style: italic; color: var(--lavender); margin-top: 1.4rem !important; }
+    .f-logo-name { font-family: 'Space Grotesk', sans-serif; font-size: .98rem; font-weight: 600; letter-spacing: .14em; }
+    .f-logo-sub { font-size: .6rem; color: var(--purple-light); letter-spacing: .28em; text-transform: uppercase; }
+    .f-col h5 { font-family: 'Space Grotesk', sans-serif; font-size: .66rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.2rem; }
+    .f-col ul { list-style: none; display: flex; flex-direction: column; gap: .7rem; }
+    .f-col ul li a { color: rgba(255,255,255,.44); text-decoration: none; font-size: .86rem; transition: color .2s; }
+    .f-col ul li a:hover { color: var(--lavender); }
+    .nl-form { display: flex; margin-top: .9rem; }
+    .nl-input {
+      flex: 1; background: rgba(255,255,255,.05);
+      border: 1px solid var(--border); border-right: none;
+      border-radius: 8px 0 0 8px;
+      padding: .72rem 1rem; color: white;
+      font-size: .8rem; outline: none;
+    }
+    .nl-input::placeholder { color: rgba(255,255,255,.18); }
+    .nl-btn {
+      background: var(--purple); border: none;
+      border-radius: 0 8px 8px 0;
+      padding: .72rem 1.1rem; color: white;
+      font-size: .82rem; cursor: pointer;
+      font-family: 'Space Grotesk', sans-serif;
+      transition: background .3s;
+    }
+    .nl-btn:hover { background: var(--purple-glow); }
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 1.8rem;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .f-copy { font-size: .78rem; color: rgba(255,255,255,.22); }
+    .f-social { display: flex; gap: .8rem; }
+    .soc-link {
+      width: 34px; height: 34px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid var(--border); border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none; color: var(--muted); font-size: .88rem;
+      transition: all .3s;
+    }
+    .soc-link:hover { background: rgba(92,78,224,.2); border-color: var(--purple); color: white; }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal { opacity: 0; transform: translateY(40px); transition: opacity .85s ease, transform .85s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    .reveal-l { opacity: 0; transform: translateX(-40px); transition: opacity .85s ease, transform .85s ease; }
+    .reveal-l.in { opacity: 1; transform: none; }
+    .reveal-r { opacity: 0; transform: translateX(40px); transition: opacity .85s ease, transform .85s ease; }
+    .reveal-r.in { opacity: 1; transform: none; }
+    .stagger > * { opacity: 0; transform: translateY(28px); transition: opacity .6s ease, transform .6s ease; }
+    .stagger.in > *:nth-child(1) { opacity:1;transform:none;transition-delay:0s; }
+    .stagger.in > *:nth-child(2) { opacity:1;transform:none;transition-delay:.08s; }
+    .stagger.in > *:nth-child(3) { opacity:1;transform:none;transition-delay:.16s; }
+    .stagger.in > *:nth-child(4) { opacity:1;transform:none;transition-delay:.24s; }
+    .stagger.in > *:nth-child(5) { opacity:1;transform:none;transition-delay:.32s; }
+    .stagger.in > *:nth-child(6) { opacity:1;transform:none;transition-delay:.40s; }
+    .stagger.in > *:nth-child(7) { opacity:1;transform:none;transition-delay:.48s; }
+    .stagger.in > *:nth-child(8) { opacity:1;transform:none;transition-delay:.56s; }
+    .stagger.in > *:nth-child(9) { opacity:1;transform:none;transition-delay:.64s; }
+    .stagger.in > *:nth-child(10) { opacity:1;transform:none;transition-delay:.72s; }
+    .stagger.in > *:nth-child(11) { opacity:1;transform:none;transition-delay:.80s; }
+    .stagger.in > *:nth-child(12) { opacity:1;transform:none;transition-delay:.88s; }
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:1024px) {
+      .services-grid { grid-template-columns: repeat(2,1fr); }
+      .benefits-grid { grid-template-columns: repeat(2,1fr); }
+      .testi-grid { grid-template-columns: repeat(2,1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .what-grid, .how-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .what-visual-wrap { height: 320px; max-width: 400px; margin: 0 auto; }
+      .how-visual { height: 300px; }
+    }
+    @media(max-width:768px) {
+      nav { padding: 1.2rem 1.5rem; }
+      nav.scrolled { padding: .9rem 1.5rem; }
+      .container { padding: 0 1.5rem; }
+      section { padding: 5rem 0; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .services-grid { grid-template-columns: 1fr; }
+      .waves-grid { grid-template-columns: 1fr; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .pillars { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .ig-grid { grid-template-columns: repeat(3,1fr); }
+      .gallery-grid { grid-template-columns: repeat(2,1fr); }
+      .g1,.g2,.g3,.g4,.g5,.g6 { grid-column: span 1; }
+      .form-grid { grid-template-columns: 1fr; }
+      .fg.full { grid-column: span 1; }
+      .form-sub { grid-column: span 1; }
+      .form-box { padding: 2rem 1.5rem; }
+      .stats-row { grid-template-columns: repeat(3,1fr); }
+      .ev-card { grid-template-columns: 80px 1fr; grid-template-rows: auto auto; }
+      .ev-card .btn-secondary { grid-column: 1/-1; }
+      .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+    }
+    @media(max-width:480px) {
+      .hero-title { font-size: 2.8rem; }
+      .hero-ctas { flex-direction: column; align-items: center; }
+      .benefits-grid { grid-template-columns: 1fr; }
+      .ig-grid { grid-template-columns: repeat(3,1fr); }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after { animation-duration:.01ms!important; transition-duration:.01ms!important; }
+    }
+
+    /* ── MOBILE REFINEMENTS ── */
+
+    /* Visual siempre arriba en stacking de 1 columna */
+    @media(max-width:1024px) {
+      .what-visual-wrap { order: -1; }
+      .how-grid { gap: 2.5rem; }
+      .how-visual { order: 2; height: 260px; }
+    }
+
+    @media(max-width:768px) {
+      /* Nav */
+      nav { padding: 1rem 1.2rem; }
+      nav.scrolled { padding: .8rem 1.2rem; }
+
+      /* Hero */
+      .hero-content { padding: 0 1.2rem; }
+      .hero-mark svg { width: 88px; height: 88px; }
+
+      /* Ocultar orbs pesados en mobile para rendimiento */
+      .hero-orb { opacity: .5; }
+
+      /* Sections */
+      section { padding: 4.5rem 0; }
+      .sec-header { margin-bottom: 3.5rem; }
+
+      /* How visual oculto en mobile — la columna de texto es suficiente */
+      .how-visual { display: none; }
+      .how-grid { grid-template-columns: 1fr; gap: 0; }
+
+      /* Event cards en mobile: stack vertical */
+      .ev-card {
+        grid-template-columns: 1fr !important;
+        gap: .9rem;
+        padding: 1.5rem;
+      }
+      .ev-date {
+        display: flex; align-items: center; gap: 1rem;
+        padding-bottom: .8rem;
+        border-bottom: 1px solid var(--border);
+      }
+      .ev-day { font-size: 2.2rem; }
+      .ev-month { text-align: left; margin-top: 0; }
+      .ev-card .btn-secondary {
+        display: block; text-align: center; width: 100%;
+        padding: .9rem !important;
+      }
+
+      /* Stats */
+      .stat-n { font-size: 2.4rem; }
+      .stats-row { gap: 1rem; }
+
+      /* Gallery placeholder altura */
+      .g-ph { height: 180px; }
+
+      /* Galeria grid en 2 cols en mobile */
+      .gallery-grid { grid-template-columns: 1fr 1fr !important; gap: .6rem; }
+      .g1,.g2,.g3,.g4,.g5,.g6 { grid-column: span 1 !important; }
+
+      /* Formulario */
+      .form-box { padding: 2rem 1.4rem; }
+      .contact-form-box { padding: 1.8rem 1.4rem; }
+
+      /* Footer */
+      .footer-grid { gap: 2rem; }
+      .f-brand p { max-width: 100%; }
+
+      /* Touch targets mínimos */
+      .btn-primary, .btn-secondary { min-height: 44px; }
+      .nav-links a, .f-col ul li a { min-height: 44px; display: inline-flex; align-items: center; }
+    }
+
+    @media(max-width:480px) {
+      .container { padding: 0 1.1rem; }
+      section { padding: 3.5rem 0; }
+
+      .hero-title { font-size: 2.7rem; }
+      .hero-mark svg { width: 72px; height: 72px; }
+      .hero-ctas { flex-direction: column; align-items: center; gap: .8rem; }
+      .hero-ctas a { width: 100%; text-align: center; }
+
+      .sec-title { font-size: 2.1rem; }
+      .benefits-grid { grid-template-columns: 1fr 1fr; }
+      .ig-grid { grid-template-columns: repeat(3,1fr); }
+
+      /* Clients tags más pequeños */
+      .client-tag { font-size: .68rem; padding: .45rem 1rem; }
+
+      /* Stats en mobile pequeño */
+      .stats-row { grid-template-columns: repeat(3,1fr); gap: .6rem; }
+      .stat-n { font-size: 2rem; }
+      .stat-l { font-size: .65rem; }
+
+      /* Waves grid 1 col */
+      .waves-grid { grid-template-columns: 1fr; gap: 1rem; }
+
+      /* Pilares 1 col */
+      .pillars { grid-template-columns: 1fr; gap: 1.2rem; }
+      .pillar { padding: 1.8rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#inicio" class="nav-logo">
+    <svg width="44" height="44" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <path id="n-top" d="M17,100 A83,83 0 0,1 183,100"/>
+        <path id="n-bot" d="M183,100 A83,83 0 0,1 17,100"/>
+      </defs>
+      <circle cx="100" cy="100" r="96" stroke="rgba(255,255,255,.6)" stroke-width="2.5"/>
+      <circle cx="100" cy="100" r="56" stroke="rgba(255,255,255,.55)" stroke-width="2"/>
+      <line x1="64" y1="60" x2="143" y2="143" stroke="rgba(255,255,255,.6)" stroke-width="3.5"/>
+      <path d="M130,70 C150,84 150,116 130,130" stroke="rgba(255,255,255,.38)" stroke-width="2.5" fill="none"/>
+      <path d="M136,64 C160,80 160,120 136,136" stroke="rgba(255,255,255,.22)" stroke-width="2" fill="none"/>
+      <text x="44" y="67" font-family="'Space Grotesk',Arial" font-size="26" font-weight="700" fill="white">4</text>
+      <circle cx="100" cy="100" r="16" stroke="rgba(255,255,255,.6)" stroke-width="3"/>
+      <text x="100" y="108" font-family="'Space Grotesk',Arial" font-size="20" font-weight="700" fill="white" text-anchor="middle">3</text>
+      <text x="122" y="149" font-family="'Space Grotesk',Arial" font-size="26" font-weight="700" fill="white">2</text>
+      <text font-family="'Space Grotesk',Arial" font-size="10.5" font-weight="600" fill="rgba(255,255,255,.72)" letter-spacing="3">
+        <textPath href="#n-top" startOffset="50%" text-anchor="middle">ELECTROMEDITATIONS</textPath>
+      </text>
+      <text font-family="'Space Grotesk',Arial" font-size="10.5" font-weight="600" fill="rgba(255,255,255,.72)" letter-spacing="3">
+        <textPath href="#n-bot" startOffset="50%" text-anchor="middle">ELECTROMEDITATIONS</textPath>
+      </text>
+    </svg>
+    <div class="nav-logo-text">432<span>ElectroMeditations</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#que-es">Experiencia</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#eventos">Eventos</a></li>
+    <li><a href="#movimiento">Nosotros</a></li>
+    <li><a href="#contacto" class="nav-cta">Reservar</a></li>
+  </ul>
+  <div class="hamburger" id="ham" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu">
+  <a href="#que-es" onclick="closeMenu()">Experiencia</a>
+  <a href="#servicios" onclick="closeMenu()">Servicios</a>
+  <a href="#galeria" onclick="closeMenu()">Galería</a>
+  <a href="#eventos" onclick="closeMenu()">Eventos</a>
+  <a href="#movimiento" onclick="closeMenu()">Nosotros</a>
+  <a href="#contacto" onclick="closeMenu()" class="btn-primary" style="font-size:1.05rem;">Reservar Cupo</a>
+  <button class="mob-close" onclick="closeMenu()">✕</button>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-orb orb3"></div>
+  <svg class="hero-wave-svg" viewBox="0 0 1440 180" preserveAspectRatio="none">
+    <path d="M0,90 C180,30 360,150 540,90 C720,30 900,150 1080,90 C1260,30 1380,150 1440,90 L1440,180 L0,180 Z" fill="rgba(92,78,224,.06)"/>
+    <path d="M0,110 C150,55 300,165 450,110 C600,55 750,165 900,110 C1050,55 1200,165 1440,110 L1440,180 L0,180 Z" fill="rgba(92,78,224,.04)"/>
+  </svg>
+  <div class="hero-content">
+    <div class="hero-mark">
+      <svg width="120" height="120" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <path id="h-top" d="M17,100 A83,83 0 0,1 183,100"/>
+          <path id="h-bot" d="M183,100 A83,83 0 0,1 17,100"/>
+        </defs>
+        <circle cx="100" cy="100" r="96" stroke="rgba(255,255,255,.55)" stroke-width="2"/>
+        <circle cx="100" cy="100" r="56" stroke="rgba(255,255,255,.5)" stroke-width="1.8"/>
+        <line x1="64" y1="60" x2="143" y2="143" stroke="rgba(255,255,255,.55)" stroke-width="3"/>
+        <path d="M130,70 C150,84 150,116 130,130" stroke="rgba(255,255,255,.32)" stroke-width="2" fill="none"/>
+        <path d="M136,64 C160,80 160,120 136,136" stroke="rgba(255,255,255,.18)" stroke-width="1.5" fill="none"/>
+        <path d="M142,59 C167,77 167,123 142,141" stroke="rgba(255,255,255,.1)" stroke-width="1.2" fill="none"/>
+        <text x="44" y="67" font-family="'Space Grotesk',Arial" font-size="26" font-weight="700" fill="rgba(255,255,255,.92)">4</text>
+        <circle cx="100" cy="100" r="16" stroke="rgba(255,255,255,.55)" stroke-width="2.8"/>
+        <text x="100" y="108" font-family="'Space Grotesk',Arial" font-size="20" font-weight="700" fill="rgba(255,255,255,.92)" text-anchor="middle">3</text>
+        <text x="122" y="149" font-family="'Space Grotesk',Arial" font-size="26" font-weight="700" fill="rgba(255,255,255,.92)">2</text>
+        <text font-family="'Space Grotesk',Arial" font-size="10.5" font-weight="600" fill="rgba(255,255,255,.82)" letter-spacing="3">
+          <textPath href="#h-top" startOffset="50%" text-anchor="middle">ELECTROMEDITATIONS</textPath>
+        </text>
+        <text font-family="'Space Grotesk',Arial" font-size="10.5" font-weight="600" fill="rgba(255,255,255,.82)" letter-spacing="3">
+          <textPath href="#h-bot" startOffset="50%" text-anchor="middle">ELECTROMEDITATIONS</textPath>
+        </text>
+      </svg>
+    </div>
+    <div class="hero-eyebrow"><span class="eyebrow">Sound Healing · Frecuencias · Bienestar Consciente</span></div>
+    <h1 class="hero-title">Donde el Sonido<br><em>se Convierte</em><br>en Sanación</h1>
+    <p class="hero-sub">Experiencias inmersivas de meditación, sound healing y frecuencias transformacionales diseñadas para reconectarte con tu estado más elevado.</p>
+    <div class="hero-ctas">
+      <a href="#eventos" class="btn-primary">Únete al Próximo Evento</a>
+      <a href="#que-es" class="btn-secondary">Explora la Experiencia</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Descender</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-band">
+  <div class="marquee-track">
+    <span class="marquee-item">Sound Healing</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Ondas Binaurales</span><span class="m-sep">✦</span>
+    <span class="marquee-item">432 Hz</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Meditación Guiada</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Experiencias Conscientes</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Transformación Energética</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Frecuencia del Amor</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Sound Healing</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Ondas Binaurales</span><span class="m-sep">✦</span>
+    <span class="marquee-item">432 Hz</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Meditación Guiada</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Experiencias Conscientes</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Transformación Energética</span><span class="m-sep">✦</span>
+    <span class="marquee-item">Frecuencia del Amor</span><span class="m-sep">✦</span>
+  </div>
+</div>
+
+<!-- QUÉ ES / SOUNDHEALING -->
+<section class="what-bg" id="que-es">
+  <div class="container">
+    <div class="what-grid">
+      <div class="what-visual-wrap reveal-l">
+        <div class="what-visual-inner">
+          <p>[Coloca aquí una foto inmersiva<br>de un evento en vivo]</p>
+        </div>
+      </div>
+      <div class="reveal-r">
+        <div class="freq-badge"><span class="freq-dot"></span>Soundhealing</div>
+        <h2 class="what-content" style="font-size:clamp(2.2rem,4vw,3.4rem);margin-bottom:1.4rem;">Una nueva forma de<br><em>sanar a través del sonido</em></h2>
+        <p style="color:var(--muted);margin-bottom:1.4rem;line-height:1.9;font-weight:300;">La sonoterapia usa frecuencias vibratorias de diferentes instrumentos para generar sonidos que calibran nuestra frecuencia, ayudando a liberar bloqueos y emociones negativas que el cuerpo sostiene.</p>
+        <p style="color:var(--muted);margin-bottom:1.4rem;line-height:1.9;font-weight:300;">La ciencia ha demostrado que la música afecta profundamente nuestro estado de ánimo — y más allá del impacto emocional, puede tener un efecto físico medible en el sistema nervioso, el sistema inmune y la reparación celular.</p>
+        <div class="stats-row stagger">
+          <div>
+            <div class="stat-n" data-target="1000">0</div>
+            <div class="stat-l">Personas<br>Transformadas</div>
+          </div>
+          <div>
+            <div class="stat-n" data-target="5">0</div>
+            <div class="stat-l">Años de<br>Experiencia</div>
+          </div>
+          <div>
+            <div class="stat-n" data-target="432">0</div>
+            <div class="stat-l">Hz — Frecuencia<br>del Amor</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO LO HACEMOS -->
+<section class="how-section" id="como">
+  <div class="container">
+    <div class="how-grid">
+      <div class="reveal-l">
+        <div class="freq-badge" style="margin-bottom:1.4rem;"><span class="freq-dot"></span>¿Cómo lo Hacemos?</div>
+        <h2 style="font-size:clamp(2.2rem,4vw,3.4rem);margin-bottom:1.5rem;">Un viaje sonoro<br><em>en vivo para ti</em></h2>
+        <p style="color:var(--muted);line-height:1.9;font-weight:300;margin-bottom:1.4rem;">Una Coach/DJ toca en vivo un set de ~45 minutos. A través de auriculares bluetooth, estarás acompañado de ondas binaurales que generan estados de concentración, relajación, calma, creatividad y desbloqueo energético en tu cerebro y cada célula de tu cuerpo.</p>
+        <p style="color:var(--muted);line-height:1.9;font-weight:300;margin-bottom:1.8rem;">La meditación está diseñada para sanar, desbloquear energía, generar enfoque y motivación. Es un viaje mágico de manifestación de sueños, emociones y deseos para que los siembres a través de tu propia energía.</p>
+        <div class="how-highlights stagger">
+          <div class="how-item">
+            <span class="how-icon">🎧</span>
+            <div class="how-item-text">
+              <h4>Auriculares Bluetooth</h4>
+              <p>Experiencia íntima e inmersiva — el sonido llega directamente a tu campo energético.</p>
+            </div>
+          </div>
+          <div class="how-item">
+            <span class="how-icon">🎛️</span>
+            <div class="how-item-text">
+              <h4>DJ Set en Vivo · ~45 min</h4>
+              <p>Música electrónica relajante compuesta y ejecutada en tiempo real para el grupo.</p>
+            </div>
+          </div>
+          <div class="how-item">
+            <span class="how-icon">🧬</span>
+            <div class="how-item-text">
+              <h4>Ondas Binaurales + Voz Guiada</h4>
+              <p>Frecuencias específicas más narración que reprograma el subconsciente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="how-visual reveal-r">
+        <div class="how-visual-text">[Coloca aquí una foto de la Coach/DJ en escenario — imagen tipo la del PDF página 8]</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="services-bg" id="servicios">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="eyebrow">Lo que Ofrecemos</span>
+      <h2 class="sec-title">Experiencias para<br><em>tu Transformación</em></h2>
+      <p class="sec-sub">Cada experiencia es diseñada intencionalmente para llevarte a estados de conexión y bienestar profundo.</p>
+    </div>
+    <div class="services-grid stagger">
+      <div class="svc-card">
+        <div class="svc-icon"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="rgba(168,156,247,.55)" stroke-width="1"/><circle cx="24" cy="24" r="8" stroke="rgba(168,156,247,.55)" stroke-width="1"/><path d="M6 24 Q14 14 22 24 Q30 34 38 24" stroke="rgba(168,156,247,.35)" stroke-width="1" fill="none"/></svg></div>
+        <h3>Eventos de<br>Sound Healing</h3>
+        <p>Sesiones grupales inmersivas con música electrónica relajante, ondas binaurales y meditación guiada en vivo por una Coach/DJ.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><path d="M24 6 L28 18 L40 18 L30 26 L34 38 L24 30 L14 38 L18 26 L8 18 L20 18 Z" stroke="rgba(168,156,247,.55)" stroke-width="1" fill="none"/></svg></div>
+        <h3>Meditación con<br>Frecuencias 432 Hz</h3>
+        <p>Viajes meditativos a 432 Hz que llevan al cerebro a estados de calma profunda, claridad y expansión de conciencia.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="14" r="7" stroke="rgba(168,156,247,.55)" stroke-width="1"/><circle cx="11" cy="33" r="6" stroke="rgba(168,156,247,.55)" stroke-width="1"/><circle cx="37" cy="33" r="6" stroke="rgba(168,156,247,.55)" stroke-width="1"/><line x1="24" y1="21" x2="15" y2="29" stroke="rgba(168,156,247,.35)" stroke-width="1"/><line x1="24" y1="21" x2="33" y2="29" stroke="rgba(168,156,247,.35)" stroke-width="1"/></svg></div>
+        <h3>Comunidad<br>Consciente</h3>
+        <p>Encuentros en espacios sagrados donde la intención colectiva amplifica la transformación individual de cada asistente.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><rect x="8" y="20" width="6" height="16" rx="3" stroke="rgba(168,156,247,.55)" stroke-width="1"/><rect x="18" y="12" width="6" height="24" rx="3" stroke="rgba(168,156,247,.55)" stroke-width="1"/><rect x="28" y="16" width="6" height="20" rx="3" stroke="rgba(168,156,247,.55)" stroke-width="1"/><rect x="38" y="24" width="6" height="12" rx="3" stroke="rgba(168,156,247,.55)" stroke-width="1"/></svg></div>
+        <h3>Sesiones Privadas<br>de Bienestar</h3>
+        <p>Experiencias personalizadas para grupos corporativos, retiros privados y activaciones de bienestar a la medida de tu empresa.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><path d="M8 36 Q24 8 40 36" stroke="rgba(168,156,247,.55)" stroke-width="1" fill="none"/><circle cx="24" cy="24" r="4" stroke="rgba(168,156,247,.55)" stroke-width="1" fill="rgba(168,156,247,.1)"/><path d="M14 30 Q24 16 34 30" stroke="rgba(168,156,247,.35)" stroke-width="1" fill="none"/></svg></div>
+        <h3>Workshops<br>Transformacionales</h3>
+        <p>Talleres que combinan coaching cuántico, PNL y meditación mindfulness para reprogramar el subconsciente.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><path d="M24 8 C15 8 8 15 8 28 C8 36 15 44 24 44 C33 44 40 36 40 28 C40 15 33 8 24 8Z" stroke="rgba(168,156,247,.55)" stroke-width="1" fill="none"/><path d="M24 16 C19 16 15 20 15 28 C15 32 19 36 24 36" stroke="rgba(168,156,247,.35)" stroke-width="1" fill="none"/><line x1="24" y1="8" x2="24" y2="4" stroke="rgba(168,156,247,.35)" stroke-width="1"/></svg></div>
+        <h3>Breathwork<br>+ Meditación</h3>
+        <p>Viajes de respiración consciente combinados con frecuencias sonoras para activar estados de sanación profunda.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ONDAS BINAURALES -->
+<section class="science-bg" id="ciencia">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="eyebrow">La Ciencia Detrás</span>
+      <h2 class="sec-title">Tipos de Ondas<br><em>Binaurales</em></h2>
+      <p class="sec-sub">Nuestro cerebro opera con ondas que se clasifican en cinco frecuencias. Elegimos la frecuencia exacta para cada experiencia.</p>
+    </div>
+    <div class="waves-grid stagger">
+      <div class="wave-card">
+        <div class="wave-sym">δ</div>
+        <div class="wave-info">
+          <h4>Ondas Delta <span class="wave-hz">0.5 – 3 Hz</span></h4>
+          <p>Las más lentas y profundas. Asociadas con sueño profundo, meditación honda y sanación celular. Estado de máxima regeneración del organismo.</p>
+        </div>
+      </div>
+      <div class="wave-card">
+        <div class="wave-sym">θ</div>
+        <div class="wave-info">
+          <h4>Ondas Theta <span class="wave-hz">3 – 8 Hz</span></h4>
+          <p>Reducen ansiedad y dolores crónicos. Asociadas con sueño, memoria a corto plazo y estados meditativos profundos. Ideales para meditación.</p>
+        </div>
+      </div>
+      <div class="wave-card">
+        <div class="wave-sym">α</div>
+        <div class="wave-info">
+          <h4>Ondas Alfa <span class="wave-hz">8 – 12 Hz</span></h4>
+          <p>Estado de calma del cerebro consciente. Mejoran la función cerebral en tareas de memoria de trabajo y aumentan la creatividad.</p>
+        </div>
+      </div>
+      <div class="wave-card">
+        <div class="wave-sym">β</div>
+        <div class="wave-info">
+          <h4>Ondas Beta <span class="wave-hz">12 – 38 Hz</span></h4>
+          <p>Pensamiento activo y vigilia. Mejoran el ánimo, el rendimiento y la memoria a largo plazo. Asociadas con entusiasmo y resolución de problemas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section class="benefits-bg">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="eyebrow">Beneficios Comprobados</span>
+      <h2 class="sec-title">Lo que Puedes<br><em>Experimentar</em></h2>
+      <p class="sec-sub">A través de esta técnica se restablece la armonía en el cuerpo físico, energético, emocional y mental.</p>
+    </div>
+    <div class="benefits-grid stagger">
+      <div class="ben-item"><span class="ben-icon">🌙</span><p>Mejora el sueño profundo</p></div>
+      <div class="ben-item"><span class="ben-icon">🧘</span><p>Reducción del estrés</p></div>
+      <div class="ben-item"><span class="ben-icon">❤️</span><p>Disminución de la presión arterial</p></div>
+      <div class="ben-item"><span class="ben-icon">✨</span><p>Reduce la ansiedad y depresión</p></div>
+      <div class="ben-item"><span class="ben-icon">🔬</span><p>Reducción del colesterol</p></div>
+      <div class="ben-item"><span class="ben-icon">🌊</span><p>Estabiliza el estado de ánimo</p></div>
+      <div class="ben-item"><span class="ben-icon">🧠</span><p>Mejora la memoria y concentración</p></div>
+      <div class="ben-item"><span class="ben-icon">💫</span><p>Reducción del dolor físico</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="gallery-bg" id="galeria">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="eyebrow">Experiencias Pasadas</span>
+      <h2 class="sec-title">Cada Encuentro,<br><em>una Transformación</em></h2>
+      <p class="sec-sub">Más de 1000 personas en Medellín, Bogotá, Pereira y Guatemala han elevado su frecuencia.</p>
+    </div>
+    <div class="gallery-grid stagger">
+      <div class="g-item g1">
+        <div class="g-ph"><span class="g-ph-icon">📸</span><p>Hyundai · 90 personas<br>Cubo Inmersivo, Medellín</p></div>
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item g2">
+        <div class="g-ph"><span class="g-ph-icon">📸</span><p>Punto Blanco · 120 personas<br>Chamorro City Hall, Bogotá</p></div>
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item g3">
+        <div class="g-ph"><span class="g-ph-icon">📸</span><p>Selina<br>Medellín</p></div>
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item g4">
+        <div class="g-ph"><span class="g-ph-icon">📸</span><p>Lovers Festival<br>Guatemala</p></div>
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item g5">
+        <div class="g-ph"><span class="g-ph-icon">📸</span><p>Click Clack Hotel<br>Bogotá</p></div>
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item g6">
+        <div class="g-ph"><span class="g-ph-icon">📸</span><p>Ambiente inmersivo<br>de evento</p></div>
+        <div class="g-overlay"></div>
+      </div>
+    </div>
+    <p class="gallery-note reveal">Coloca tus fotos en <code>assets/gallery/</code> y reemplaza los placeholders con etiquetas <code>&lt;img&gt;</code>.</p>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section class="clients-bg">
+  <div class="container">
+    <p class="clients-label">Han confiado en ElectroMeditations</p>
+    <div class="clients-wrap stagger">
+      <span class="client-tag">Selina</span>
+      <span class="client-tag">Hyundai</span>
+      <span class="client-tag">L'Occitane</span>
+      <span class="client-tag">Punto Blanco</span>
+      <span class="client-tag">Click Clack Hotel</span>
+      <span class="client-tag">Healing Forest</span>
+      <span class="client-tag">Restaurante Rúnico</span>
+      <span class="client-tag">Hotel 23</span>
+      <span class="client-tag">Xpan Group</span>
+      <span class="client-tag">Lovers Festival</span>
+      <span class="client-tag">DiLusso × SkinLab</span>
+      <span class="client-tag">Fauno Culture Group</span>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTOS + INSCRIPCIÓN -->
+<section class="events-bg" id="eventos">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="eyebrow">Próximas Experiencias</span>
+      <h2 class="sec-title">Próximos<br><em>Eventos</em></h2>
+      <p class="sec-sub">Cada experiencia es única e irrepetible. Los cupos son limitados para garantizar la calidad de cada vivencia.</p>
+    </div>
+    <div class="events-list stagger">
+      <div class="ev-card">
+        <div class="ev-date">
+          <div class="ev-day">[DD]</div>
+          <div class="ev-month">[Mes Año]</div>
+        </div>
+        <div class="ev-info">
+          <h3>ElectroMeditation · Experiencia Grupal</h3>
+          <p>[Descripción del evento — espacio, temática, cupos disponibles]</p>
+          <div class="ev-meta">
+            <span>📍 [Ciudad, Lugar]</span>
+            <span>⏱ ~45 minutos</span>
+            <span>👥 Cupos limitados</span>
+          </div>
+        </div>
+        <a href="#registro" class="btn-secondary">Reservar</a>
+      </div>
+      <div class="ev-card">
+        <div class="ev-date">
+          <div class="ev-day">[DD]</div>
+          <div class="ev-month">[Mes Año]</div>
+        </div>
+        <div class="ev-info">
+          <h3>ElectroMeditation · Evento Corporativo</h3>
+          <p>[Descripción para empresas — retiro de bienestar, team building consciente, wellness day]</p>
+          <div class="ev-meta">
+            <span>📍 [Ciudad, Lugar]</span>
+            <span>⏱ ~45 minutos</span>
+            <span>👥 Grupal</span>
+          </div>
+        </div>
+        <a href="#registro" class="btn-secondary">Reservar</a>
+      </div>
+    </div>
+
+    <!-- FORMULARIO INSCRIPCIÓN -->
+    <div class="form-box reveal" id="registro">
+      <span class="eyebrow" style="display:block;margin-bottom:.7rem;">Inscripción</span>
+      <h3>Reserva tu Cupo</h3>
+      <p>Cupos limitados. Tu transformación comienza aquí.</p>
+      <form class="form-grid" onsubmit="handleSubmit(event)">
+        <div class="fg">
+          <label>Nombre Completo</label>
+          <input type="text" placeholder="Tu nombre completo" required>
+        </div>
+        <div class="fg">
+          <label>Correo Electrónico</label>
+          <input type="email" placeholder="tu@correo.com" required>
+        </div>
+        <div class="fg">
+          <label>Teléfono</label>
+          <input type="tel" placeholder="+57 300 000 0000">
+        </div>
+        <div class="fg">
+          <label>Evento de Interés</label>
+          <select>
+            <option value="">Selecciona un evento</option>
+            <option>Próximo Evento Grupal</option>
+            <option>Evento Corporativo</option>
+            <option>Sesión Privada</option>
+            <option>Workshop Transformacional</option>
+          </select>
+        </div>
+        <div class="fg full">
+          <label>Mensaje (opcional)</label>
+          <textarea placeholder="Cuéntanos sobre ti o qué buscas en esta experiencia..."></textarea>
+        </div>
+        <div class="form-sub">
+          <button type="submit" class="btn-primary" style="font-size:.95rem;padding:1.1rem 3.2rem;">Reservar Mi Cupo</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / EL MOVIMIENTO -->
+<section class="movement-bg" id="movimiento">
+  <div class="container">
+    <div class="movement-body reveal">
+      <span class="eyebrow" style="display:block;margin-bottom:1rem;">El Movimiento</span>
+      <h2>Más que eventos.<br><em>Una frecuencia.</em></h2>
+      <p>Con los fundamentos del soundhealing, las bases del coaching cuántico, la programación neurolingüística y la meditación mindfulness, hace 5 años creamos una experiencia llamada ElectroMeditations.</p>
+      <p>Es una práctica que reúne música electrónica relajante, ondas binaurales y una meditación guiada por voz — llevando al participante a estados de conexión para reprogramar su subconsciente y estimular sensaciones de bienestar que le lleven a vivir diferente su presente.</p>
+      <p>Más de 1000 personas en Colombia, Guatemala y más allá han elevado su frecuencia energética a la <em style="color:var(--lavender);">frecuencia del amor</em> con 432.Electromeditations.</p>
+    </div>
+    <div class="pillars stagger">
+      <div class="pillar">
+        <div class="pillar-n">01</div>
+        <h4>Sound Healing</h4>
+        <p>Frecuencias vibratorias cuidadosamente seleccionadas que resuenan con cada célula de tu cuerpo y sistema nervioso.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">02</div>
+        <h4>Ondas Binaurales</h4>
+        <p>Tecnología sonora que induce estados cerebrales específicos de relajación profunda, claridad y expansión de conciencia.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">03</div>
+        <h4>Meditación Guiada</h4>
+        <p>Narrativas transformacionales que reprograman el subconsciente y activan tu potencial más elevado a través de la voz.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonials-bg" id="testimonios">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="eyebrow">Testimonios</span>
+      <h2 class="sec-title">Lo que Dicen<br><em>Quienes lo Vivieron</em></h2>
+    </div>
+    <div class="testi-grid stagger">
+      <div class="testi-card">
+        <div class="testi-q">"</div>
+        <p class="testi-text">[Agrega aquí el testimonio real de un asistente — sus palabras sobre la transformación que vivió en la experiencia]</p>
+        <div class="testi-author">
+          <div class="testi-av">A</div>
+          <div>
+            <div class="testi-name">[Nombre del Asistente]</div>
+            <div class="testi-ev">Evento · [Ciudad, Fecha]</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-q">"</div>
+        <p class="testi-text">[Agrega aquí el testimonio real de un asistente — sus palabras sobre la transformación que vivió en la experiencia]</p>
+        <div class="testi-author">
+          <div class="testi-av">B</div>
+          <div>
+            <div class="testi-name">[Nombre del Asistente]</div>
+            <div class="testi-ev">Evento · [Ciudad, Fecha]</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-q">"</div>
+        <p class="testi-text">[Agrega aquí el testimonio real de un asistente — sus palabras sobre la transformación que vivió en la experiencia]</p>
+        <div class="testi-author">
+          <div class="testi-av">C</div>
+          <div>
+            <div class="testi-name">[Nombre del Asistente]</div>
+            <div class="testi-ev">Evento · [Ciudad, Fecha]</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="ig-section" id="instagram">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow" style="display:block;margin-bottom:.9rem;">Sigue el Viaje</span>
+      <h2 class="sec-title">Nuestro<br><em>Instagram</em></h2>
+      <p style="font-size:.9rem;color:var(--muted);margin-bottom:.6rem;">Únete a la comunidad de conciencia y frecuencia elevada</p>
+      <div class="ig-handle-big">@electromeditations432</div>
+    </div>
+    <div class="ig-grid stagger">
+      <div class="ig-post"><div class="ig-ph">Foto IG</div><div class="ig-ov">❤️</div></div>
+      <div class="ig-post"><div class="ig-ph">Foto IG</div><div class="ig-ov">❤️</div></div>
+      <div class="ig-post"><div class="ig-ph">Foto IG</div><div class="ig-ov">❤️</div></div>
+      <div class="ig-post"><div class="ig-ph">Foto IG</div><div class="ig-ov">❤️</div></div>
+      <div class="ig-post"><div class="ig-ph">Foto IG</div><div class="ig-ov">❤️</div></div>
+      <div class="ig-post"><div class="ig-ph">Foto IG</div><div class="ig-ov">❤️</div></div>
+    </div>
+    <div style="text-align:center;">
+      <a href="https://www.instagram.com/electromeditations432/" target="_blank" rel="noopener" class="btn-primary">Seguir en Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact-bg" id="contacto">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal-l">
+        <span class="eyebrow" style="display:block;margin-bottom:1rem;">Conectemos</span>
+        <h2>¿Listo para elevar<br><em>tu frecuencia?</em></h2>
+        <p style="color:var(--muted);line-height:1.85;margin:1.4rem 0 2.4rem;font-weight:300;">Escríbenos para organizar una experiencia privada, evento corporativo o para conocer los próximos encuentros abiertos al público.</p>
+        <div class="contact-details">
+          <div class="c-detail">
+            <div class="c-icon">✉️</div>
+            <div class="c-text"><a href="mailto:432electromeditations@gmail.com">432electromeditations@gmail.com</a></div>
+          </div>
+          <div class="c-detail">
+            <div class="c-icon">📱</div>
+            <div class="c-text"><a href="https://wa.me/573000000000" target="_blank" rel="noopener">WhatsApp — [Tu número aquí]</a></div>
+          </div>
+          <div class="c-detail">
+            <div class="c-icon">📸</div>
+            <div class="c-text"><a href="https://www.instagram.com/electromeditations432/" target="_blank" rel="noopener">@electromeditations432</a></div>
+          </div>
+          <div class="c-detail">
+            <div class="c-icon">📍</div>
+            <div class="c-text">Medellín &amp; Bogotá, Colombia</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-box reveal-r">
+        <form onsubmit="handleSubmit(event)">
+          <div style="display:flex;flex-direction:column;gap:1.2rem;">
+            <div class="fg"><label>Nombre</label><input type="text" placeholder="Tu nombre" required></div>
+            <div class="fg"><label>Correo Electrónico</label><input type="email" placeholder="tu@correo.com" required></div>
+            <div class="fg">
+              <label>Tipo de Consulta</label>
+              <select>
+                <option value="">Selecciona una opción</option>
+                <option>Información sobre eventos</option>
+                <option>Evento privado / corporativo</option>
+                <option>Colaboración</option>
+                <option>Otra consulta</option>
+              </select>
+            </div>
+            <div class="fg"><label>Mensaje</label><textarea placeholder="Cuéntanos sobre lo que necesitas..." style="min-height:120px;"></textarea></div>
+            <button type="submit" class="btn-primary" style="width:100%;text-align:center;padding:1.1rem;">Conectemos</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="f-brand">
+        <div style="display:flex;align-items:center;gap:.7rem;margin-bottom:.4rem;">
+          <svg width="36" height="36" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <path id="f-top" d="M17,100 A83,83 0 0,1 183,100"/>
+              <path id="f-bot" d="M183,100 A83,83 0 0,1 17,100"/>
+            </defs>
+            <circle cx="100" cy="100" r="96" stroke="rgba(255,255,255,.38)" stroke-width="2.5"/>
+            <circle cx="100" cy="100" r="56" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+            <line x1="64" y1="60" x2="143" y2="143" stroke="rgba(255,255,255,.38)" stroke-width="3.5"/>
+            <path d="M130,70 C150,84 150,116 130,130" stroke="rgba(255,255,255,.22)" stroke-width="2.5" fill="none"/>
+            <text x="44" y="67" font-family="'Space Grotesk',Arial" font-size="26" font-weight="700" fill="rgba(255,255,255,.65)">4</text>
+            <circle cx="100" cy="100" r="16" stroke="rgba(255,255,255,.38)" stroke-width="3"/>
+            <text x="100" y="108" font-family="'Space Grotesk',Arial" font-size="20" font-weight="700" fill="rgba(255,255,255,.65)" text-anchor="middle">3</text>
+            <text x="122" y="149" font-family="'Space Grotesk',Arial" font-size="26" font-weight="700" fill="rgba(255,255,255,.65)">2</text>
+            <text font-family="'Space Grotesk',Arial" font-size="10.5" font-weight="600" fill="rgba(255,255,255,.38)" letter-spacing="3">
+              <textPath href="#f-top" startOffset="50%" text-anchor="middle">ELECTROMEDITATIONS</textPath>
+            </text>
+            <text font-family="'Space Grotesk',Arial" font-size="10.5" font-weight="600" fill="rgba(255,255,255,.38)" letter-spacing="3">
+              <textPath href="#f-bot" startOffset="50%" text-anchor="middle">ELECTROMEDITATIONS</textPath>
+            </text>
+          </svg>
+          <div><div class="f-logo-name">432</div><div class="f-logo-sub">ElectroMeditations</div></div>
+        </div>
+        <p>Experiencias conscientes de sound healing, meditación y frecuencias transformacionales.</p>
+        <p class="f-statement">"Más que eventos. Una frecuencia."</p>
+      </div>
+      <div class="f-col">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#que-es">La Experiencia</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#movimiento">El Movimiento</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="mailto:432electromeditations@gmail.com">Email</a></li>
+          <li><a href="https://www.instagram.com/electromeditations432/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://wa.me/573000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h5>Suscríbete</h5>
+        <p style="font-size:.8rem;color:rgba(255,255,255,.35);line-height:1.6;margin-bottom:.2rem;">Recibe información de próximos eventos antes que nadie.</p>
+        <div class="nl-form">
+          <input type="email" class="nl-input" placeholder="tu@correo.com">
+          <button class="nl-btn">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="f-copy">© 2026 432 ElectroMeditations. Todos los derechos reservados.</span>
+      <div class="f-social">
+        <a href="https://www.instagram.com/electromeditations432/" target="_blank" rel="noopener" class="soc-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="mailto:432electromeditations@gmail.com" class="soc-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="https://wa.me/573000000000" target="_blank" rel="noopener" class="soc-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // NAV SCROLL
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 50);
+  }, { passive: true });
+
+  // MOBILE MENU
+  function toggleMenu() {
+    const m = document.getElementById('mobileMenu');
+    m.style.display = m.style.display === 'flex' ? 'none' : 'flex';
+  }
+  function closeMenu() {
+    document.getElementById('mobileMenu').style.display = 'none';
+  }
+
+  // INTERSECTION OBSERVER — reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal, .reveal-l, .reveal-r, .stagger').forEach(el => io.observe(el));
+
+  // COUNTER ANIMATION
+  const counterIO = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCount(e.target);
+        counterIO.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('[data-target]').forEach(el => counterIO.observe(el));
+
+  function animateCount(el) {
+    const target = parseInt(el.getAttribute('data-target'));
+    const dur = 2200;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min((now - start) / dur, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      const v = Math.round(target * ease);
+      el.textContent = target >= 1000 ? (v >= 1000 ? '+' + v.toLocaleString() : v) : v;
+      if (p < 1) requestAnimationFrame(tick);
+      else el.textContent = target >= 1000 ? '+' + target.toLocaleString() : target;
+    }
+    requestAnimationFrame(tick);
+  }
+
+  // PARALLAX on hero orbs
+  window.addEventListener('scroll', () => {
+    const sy = window.scrollY;
+    document.querySelectorAll('.hero-orb').forEach((o, i) => {
+      o.style.transform = `translateY(${sy * (0.18 + i * 0.08)}px)`;
+    });
+  }, { passive: true });
+
+  // SMOOTH SCROLL
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  // FORM SUBMIT
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"]');
+    const orig = btn.textContent;
+    btn.textContent = '✓ Enviado — Te contactaremos pronto';
+    btn.style.background = 'linear-gradient(135deg,#4ade80,#16a34a)';
+    setTimeout(() => { btn.textContent = orig; btn.style.background = ''; }, 4000);
+  }
+</script>
+</body>
+</html>
